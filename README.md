@@ -1,5 +1,7 @@
 # agent-idempotency-guard
 
+> **This code now lives in [agent-guard](https://github.com/yksanjo/agent-guard)** as `agent_guard.idempotency`, alongside run budgets. New work happens there; this repo stays up for existing links.
+
 Stop agent retries from repeating side effects, in dependency-free Python.
 
 Agents retry. Networks flake, models re-issue the same tool call, loops
