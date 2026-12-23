@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.idempotency`](https://github.com/yksanjo/agent-guard/blob/main/docs/idempotency.md), with its full history. This repo is archived.
+
 # agent-idempotency-guard
 
 > **This code now lives in [agent-guard](https://github.com/yksanjo/agent-guard)** as `agent_guard.idempotency`, alongside run budgets. New work happens there; this repo stays up for existing links.
